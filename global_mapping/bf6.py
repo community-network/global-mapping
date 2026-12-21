@@ -1427,8 +1427,8 @@ WEAPONS = {
         "altImage": "https://cdn.gametools.network/weapons/bf6/white/t_ui_mrgga_factory_icon.webp",
         "translationId": "ID_WEAPON_MRGGA",
     },
-    "wp_ar_mrggs": {
-        "type": "Assault Rifles",
+    "wp_dmr_mrggs": {
+        "type": "DMRs",
         "weaponName": "Mk 1 Mod 0",
         "image": "https://cdn.gametools.network/weapons/bf6/t_ui_mrggs_factory_icon.webp",
         "altImage": "https://cdn.gametools.network/weapons/bf6/white/t_ui_mrggs_factory_icon.webp",
