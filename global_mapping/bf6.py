@@ -1462,6 +1462,13 @@ WEAPONS = {
         "altImage": "https://cdn.gametools.network/weapons/bf6/white/t_ui_devgru_factory_icon.webp",
         "translationId": "ID_WEAPON_N4DEVGRU",
     },
+    "wp_dmr_mrggs": {
+        "type": "DMRs",
+        "weaponName": "Mk 1 Mod 0",
+        "image": "",  # TODO: missing image
+        "altImage": "",
+        "translationId": "ID_WEAPON_MRGGS",
+    },
 }
 WEAPON_GROUPS = {
     "wp_temp": {
